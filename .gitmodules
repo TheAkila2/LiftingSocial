@@ -1,0 +1,3 @@
+[submodule "lifting-social-backend"]
+	path = lifting-social-backend
+	url = https://github.com/TheAkila/lifting-social-backend.git
